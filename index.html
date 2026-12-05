@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111110">
+  <meta name="description" content="Portfólio de Rúben Rosa Lisboa, estudante de Engenharia Informática em Leiria. Projetos em Python e Java.">
+  <title>Rúben Rosa Lisboa — Portfólio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#inicio" class="brand" aria-label="Rúben Rosa Lisboa, início">
+        <span class="brand-mark" aria-hidden="true">RL</span><span>Rúben Lisboa</span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="#projetos">Projetos</a>
+        <a href="#sobre">Sobre</a>
+        <a class="header-contact" href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="wrap hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true"></span> Estudante de Engenharia Informática</p>
+        <h1 id="hero-title">Rúben Rosa<br> <em>Lisboa<span>.</span></em></h1>
+        <p class="hero-description">Desenvolvo aplicações em Python e Java, de ferramentas de produtividade a aplicações web com mapas interativos.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projetos">Explorar projetos</a>
+          <a class="button button-secondary" href="#sobre">Sobre mim</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-corner top-left"></div><div class="art-corner top-right"></div>
+        <div class="art-corner bottom-left"></div><div class="art-corner bottom-right"></div>
+        <canvas id="orb"></canvas>
+        <span class="art-code">&lt;/&gt;</span>
+        <span class="art-location"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 10c0 5-8 10-8 10S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> Leiria, Portugal</span>
+      </div>
+    </section>
+
+    <section class="wrap projects section" id="projetos" aria-labelledby="project-title">
+      <div class="section-top">
+        <div>
+          <p class="eyebrow"><span aria-hidden="true"></span> Portfólio</p>
+          <h2 id="project-title">Projetos<em>.</em></h2>
+        </div>
+        <div class="filters" role="group" aria-label="Filtrar projetos por tecnologia" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">Todos</button>
+          <button type="button" data-filter="python" aria-pressed="false">Python</button>
+          <button type="button" data-filter="java" aria-pressed="false">Java</button>
+        </div>
+      </div>
+      <p class="sr-only" id="filter-status" role="status"></p>
+
+      <section class="project-group" data-group="python" aria-labelledby="python-title">
+        <div class="group-heading"><span class="language-symbol" aria-hidden="true">Py</span><h3 id="python-title">Python</h3><span class="group-count">4 projetos</span></div>
+        <div class="project-grid">
+          <article class="project" data-project="gymfinder">
+            <div class="project-art gym-art" aria-hidden="true">
+              <div class="mock gym-window">
+                <div class="mock-top"><i></i><i></i><i></i><span>GymFinder</span></div>
+                <div class="mock-map">
+                  <div class="map-list"><b>Explorar ginásios</b><span>Pesquisar por cidade</span><i></i><i></i><i></i></div>
+                  <div class="map-drawing"><div class="map-road"></div><i></i><i></i><i></i><span>LEIRIA</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Aplicação web</p>
+              <h4>GymFinder</h4>
+              <p>Pesquisa de ginásios por nome, cidade ou morada, com localização num mapa interativo e mensalidades quando disponíveis.</p>
+              <ul class="tags" aria-label="Tecnologias"><li>FastAPI</li><li>PostgreSQL</li><li>MapLibre GL JS</li></ul>
+              <button type="button" class="detail-button" aria-label="Ver detalhes de GymFinder" hidden>Ver detalhes</button>
+            </div>
+          </article>
+
+          <article class="project" data-project="financegestor">
+            <div class="project-art finance-art" aria-hidden="true">
+              <div class="mock finance-window">
+                <div class="mock-top"><i></i><i></i><i></i><span>Terminal</span></div>
+                <div class="mock-terminal">
+                  <strong>◇ FINANCEGESTOR</strong>
+                  <div class="mock-metrics"><span>ORÇAMENTO<b>1.500,00 €</b></span><span>DESPESAS<b>430,50 €</b></span></div>
+                  <p>Meta de poupança <i></i></p>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Aplicação de terminal</p>
+              <h4>FinanceGestor</h4>
+              <p>Gestão de finanças pessoais no terminal, com registo de despesas, orçamentos mensais e acompanhamento de metas de poupança.</p>
+              <ul class="tags" aria-label="Tecnologias"><li>Rich</li><li>MySQL</li><li>Matplotlib</li></ul>
+              <button type="button" class="detail-button" aria-label="Ver detalhes de FinanceGestor" hidden>Ver detalhes</button>
+            </div>
+          </article>
+
+          <article class="project" data-project="markpad">
+            <div class="project-art mark-art" aria-hidden="true">
+              <div class="mock mark-window">
+                <div class="mock-top"><i></i><i></i><i></i><span>notas.md</span></div>
+                <div class="mock-editor"><div><b># Notas</b><span>Área de um círculo</span><code>$$ A = \pi r^2 $$</code></div><div><strong>Notas</strong><span>Área de um círculo</span><em>A = πr²</em></div></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Aplicação de secretária</p>
+              <h4>MarkPad</h4>
+              <p>Editor de Markdown que funciona offline, com pré-visualização e um construtor de fórmulas matemáticas.</p>
+              <ul class="tags" aria-label="Tecnologias"><li>pywebview</li><li>CodeMirror</li><li>KaTeX</li></ul>
+              <button type="button" class="detail-button" aria-label="Ver detalhes de MarkPad" hidden>Ver detalhes</button>
+            </div>
+          </article>
+
+          <article class="project" data-project="passgenerator">
+            <div class="project-art pass-art" aria-hidden="true">
+              <div class="mock pass-window">
+                <div class="mock-top"><i></i><i></i><i></i><span>PassGenerator</span></div>
+                <div class="mock-password"><b>Gerador de palavras-passe</b><div>•••• •••• •••• ••••</div><p>Comprimento <span>16 caracteres</span></p><i></i></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Aplicação de terminal</p>
+              <h4>PassGenerator</h4>
+              <p>Geração de palavras-passe com comprimento e tipos de caracteres configuráveis, com análise da combinação gerada.</p>
+              <ul class="tags" aria-label="Tecnologias"><li>Rich</li><li>pyperclip</li></ul>
+              <button type="button" class="detail-button" aria-label="Ver detalhes de PassGenerator" hidden>Ver detalhes</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="project-group" data-group="java" aria-labelledby="java-title">
+        <div class="group-heading"><span class="language-symbol java-symbol" aria-hidden="true">Ja</span><h3 id="java-title">Java</h3><span class="group-count">1 projeto</span></div>
+        <div class="project-grid">
+          <article class="project project-wide" data-project="deskbuddy">
+            <div class="project-art desk-art" aria-hidden="true">
+              <div class="mock desk-window">
+                <div class="mock-top"><i></i><i></i><i></i><span>DeskBuddy</span></div>
+                <div class="mock-desk"><div class="timer"><b>25:00</b><span>Sessão de foco</span></div><div class="mock-routines"><b>Rotinas</b><span>Modo Programar</span><span>Modo Estudo</span><span>Modo Relaxar</span></div></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Aplicação de secretária</p>
+              <h4>DeskBuddy</h4>
+              <p>Assistente de secretária com atalhos para aplicações favoritas, rotinas personalizáveis e temporizadores de foco e pausa.</p>
+              <ul class="tags" aria-label="Tecnologias"><li>JavaFX</li><li>Maven</li></ul>
+              <button type="button" class="detail-button" aria-label="Ver detalhes de DeskBuddy" hidden>Ver detalhes</button>
+            </div>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <section class="wrap section about" id="sobre" aria-labelledby="about-title">
+      <div>
+        <p class="eyebrow"><span aria-hidden="true"></span> Perfil</p>
+        <h2 id="about-title">Sobre mim<em>.</em></h2>
+        <p>Tenho 22 anos e vivo em Leiria. Concluí o TeSP em Programação e Tecnologias de Informação e frequento o 2.º ano da licenciatura em Engenharia Informática.</p>
+      </div>
+      <ul class="education" aria-label="Percurso académico">
+        <li><span>Em curso · 2.º ano</span><h3>Engenharia Informática</h3><p>Licenciatura</p></li>
+        <li><span>Concluído</span><h3>Programação e Tecnologias de Informação</h3><p>Curso Técnico Superior Profissional</p></li>
+      </ul>
+    </section>
+
+    <section class="wrap section contact" id="contacto" aria-labelledby="contact-title">
+      <div class="contact-panel">
+        <div>
+          <p class="eyebrow"><span aria-hidden="true"></span> Contacto</p>
+          <h2 id="contact-title">Vamos conversar<em>?</em></h2>
+          <p>Para oportunidades, colaboração ou perguntas sobre os meus projetos.</p>
+          <address id="contact-details" hidden></address>
+        </div>
+        <div class="contact-actions">
+          <a class="button button-primary" id="email-link" hidden>Enviar e-mail</a>
+          <a class="button button-secondary" href="https://github.com/Lisboa14">GitHub</a>
+          <a class="button button-secondary" id="linkedin-link" hidden>LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap site-footer"><span>© Rúben Rosa Lisboa</span><a href="#inicio">Voltar ao início</a></footer>
+
+  <dialog id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <form method="dialog"><button class="dialog-close" aria-label="Fechar detalhes" autofocus>×</button></form>
+      <p class="project-type" id="dialog-type"></p>
+      <h2 id="dialog-title"></h2>
+      <p id="dialog-description"></p>
+      <h3>Funcionalidades</h3>
+      <ul class="dialog-features" id="dialog-features"></ul>
+      <a class="button button-secondary" id="dialog-link">Ver repositório no GitHub</a>
+    </div>
+  </dialog>
+</body>
+</html>
